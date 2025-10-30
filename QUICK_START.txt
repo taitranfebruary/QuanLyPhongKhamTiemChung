@@ -1,0 +1,33 @@
+╔══════════════════════════════════════════════════════════════╗
+║   HƯỚNG DẪN NHANH - Chạy trên Windows                       ║
+╚══════════════════════════════════════════════════════════════╝
+
+📦 BƯỚC 1: CHUYỂN DỰ ÁN SANG WINDOWS
+   └─ Nén thư mục này và copy sang Windows
+   └─ Hoặc push lên Git và clone trên Windows
+
+💻 BƯỚC 2: CÀI ĐẶT (Trên Windows)
+   ├─ Visual Studio 2022 Community (FREE)
+   │  └─ https://visualstudio.microsoft.com/downloads/
+   └─ MongoDB Community Server
+      └─ https://www.mongodb.com/try/download/community
+
+🚀 BƯỚC 3: CHẠY
+   1. Mở file: QuanLyPhongKhamTiemChung.csproj
+   2. Nhấn F5 trong Visual Studio
+   3. Form đăng nhập sẽ hiện ra
+
+🔐 TÀI KHOẢN MẶC ĐỊNH:
+   ┌─────────────────────────────────────┐
+   │ Admin   │ admin  │ admin123         │
+   │ Bác sĩ  │ bacsi  │ 123456           │
+   │ Lễ tân  │ letan  │ 123456           │
+   └─────────────────────────────────────┘
+
+📚 XEM THÊM:
+   - README.md (Hướng dẫn chi tiết)
+   - HUONG_DAN_WINDOWS.md (Hướng dẫn từng bước)
+
+╔══════════════════════════════════════════════════════════════╗
+║  ⚠️  LƯU Ý: Dự án WinForms chỉ chạy trên Windows!          ║
+╚══════════════════════════════════════════════════════════════╝
