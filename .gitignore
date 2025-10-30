@@ -49,3 +49,9 @@ $RECYCLE.BIN/
 
 # Mac
 .DS_Store
+
+# Các file hướng dẫn (không push lên GitHub)
+.github/
+HUONG_DAN_*.md
+QUICK_START.txt
+PUSH_INSTRUCTIONS.txt
